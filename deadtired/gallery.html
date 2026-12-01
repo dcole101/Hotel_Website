@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Dead Tired</title>
+
+    <link rel="icon" type="image/gif" href="watch2.gif" />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Limelight&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet" />
+
+    <!-- EXTERNAL STYLESHEETS -->
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="buttonstyle.css" />
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <!-- =========================================
+       GALLERY + LIGHTBOX CSS
+  ========================================== -->
+
+    <style>
+      /* GALLERY CONTAINER */
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+
+        width: 100%;
+        max-width: 1400px;
+
+        margin: 0 auto;
+        padding: 30px;
+
+        box-sizing: border-box;
+      }
+
+      /* GALLERY ITEMS */
+
+      .gallery-item {
+        width: 100%;
+        overflow: hidden;
+        border-radius: 8px;
+      }
+
+      .gallery-item img {
+        display: block;
+
+        width: 100%;
+        height: auto;
+
+        border-radius: 8px;
+
+        cursor: zoom-in;
+
+        transition: transform 0.3s ease;
+      }
+
+      .gallery-item img:hover {
+        transform: scale(1.03);
+      }
+
+      /* TABLET */
+
+      @media (max-width: 768px) {
+        .gallery {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 15px;
+          padding: 15px;
+        }
+      }
+
+      /* MOBILE */
+
+      @media (max-width: 480px) {
+        .gallery {
+          grid-template-columns: 1fr;
+          gap: 15px;
+        }
+      }
+
+      /* =========================================
+       LIGHTBOX OVERLAY
+    ========================================== */
+
+      .lightbox {
+        display: none;
+
+        position: fixed;
+        inset: 0;
+
+        z-index: 99999;
+
+        width: 100%;
+        height: 100%;
+
+        background: rgba(0, 0, 0, 0.95);
+
+        justify-content: center;
+        align-items: center;
+
+        padding: 30px;
+        box-sizing: border-box;
+      }
+
+      /* ACTIVE LIGHTBOX */
+
+      .lightbox.active {
+        display: flex;
+      }
+
+      /* ENLARGED IMAGE */
+
+      .lightbox img {
+        display: block;
+
+        max-width: 95%;
+        max-height: 90vh;
+
+        width: auto;
+        height: auto;
+
+        object-fit: contain;
+
+        border-radius: 4px;
+
+        box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
+      }
+
+      /* CLOSE BUTTON */
+
+      .close-btn {
+        position: absolute;
+
+        top: 20px;
+        right: 35px;
+
+        color: white;
+
+        font-size: 45px;
+        font-weight: bold;
+
+        background: none;
+        border: none;
+
+        cursor: pointer;
+
+        z-index: 100000;
+      }
+
+      .close-btn:hover {
+        color: #aaa;
+      }
+
+      /* MOBILE LIGHTBOX */
+
+      @media (max-width: 600px) {
+        .lightbox {
+          padding: 15px;
+        }
+
+        .lightbox img {
+          max-width: 100%;
+          max-height: 80vh;
+        }
+
+        .close-btn {
+          top: 10px;
+          right: 20px;
+        }
+      }
+    </style>
+
+    <!-- EXISTING SITE JAVASCRIPT -->
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- =========================================
+       NAVIGATION
+  ========================================== -->
+
+    <header class="site-header">
+      <!-- CUSTOM CURSOR -->
+      <img src="ghost_cursor2.png" alt="" class="trailing-image" id="trailImage" />
+
+      <div class="site-header__bar">
+        <a class="site-header__brand" href="home.html"> Dead Tired </a>
+
+        <button class="site-header__toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-header__nav" id="site-nav">
+          <a href="home.html">About the Film</a>
+
+          <a href="home.html">Meet the Characters</a>
+
+          <a href="home.html">About Us</a>
+
+          <a href="home.html">Production</a>
+
+          <a href="home.html">The Team</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- =========================================
+       HERO SECTION
+  ========================================== -->
+
+    <header class="hero">
+      <div class="ticket-stack">
+        <div class="scrap scrap-b paper" data-torn></div>
+
+        <div class="ticket paper" data-torn>
+          <div class="gold-frame">
+            <div class="title-plate">
+              <p class="eyebrow">A Short Film by Electric Spuds</p>
+
+              <img src="LOGO_DEADTIRED2.png" alt="Dead Tired" class="hero-title-image" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================================
+       MAIN CONTENT
+  ========================================== -->
+
+    <main>
+      <section class="panel paper reveal" data-torn>
+        <div class="panel-head">
+          <span class="skyline left"></span>
+
+          <h2>Gallery</h2>
+
+          <span class="skyline right"></span>
+        </div>
+
+        <!-- GALLERY -->
+
+        <div class="panel-body">
+          <div class="content">
+            <div class="gallery">
+              <!-- IMAGE 1 -->
+
+              <div class="gallery-item">
+                <img src="Images/bbscult2.png" alt="The Deepwoods Hotel concept artwork" />
+              </div>
+
+              <div class="gallery-item">
+                <img src="Images/bingportrait_withbg.png" alt="The Deepwoods Hotel concept artwork" />
+              </div>
+
+              <div class="gallery-item">
+                <img src="Images/bbscult2.png" alt="The Deepwoods Hotel concept artwork" />
+              </div>
+
+              <!-- ADD MORE IMAGES HERE -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================
+       LIGHTBOX
+  ========================================== -->
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+      <button class="close-btn" type="button" aria-label="Close image viewer">&times;</button>
+
+      <img id="lightbox-img" src="" alt="Enlarged gallery image" />
+    </div>
+
+    <!-- =========================================
+       FOOTER
+  ========================================== -->
+
+    <footer class="footer paper reveal" data-torn>
+      <div class="gold-frame">
+        <h2>Follow Our Journey</h2>
+
+        <p class="credit">A film by Electric Spuds.</p>
+
+        <!-- SOCIAL MEDIA ICONS -->
+
+        <div class="iconbody">
+          <ul class="social">
+            <li>
+              <i class="fa fa-envelope"></i>
+            </li>
+
+            <li>
+              <i class="fa fa-instagram"></i>
+            </li>
+
+            <li>
+              <a href="https://www.linkedin.com/in/electricspuds/">
+                <i class="fa fa-linkedin"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/@ElectricSpuds">
+                <i class="fa fa-youtube"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =========================================
+       GALLERY LIGHTBOX JAVASCRIPT
+  ========================================== -->
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const galleryImages = document.querySelectorAll(".gallery-item img");
+
+        const lightbox = document.getElementById("lightbox");
+
+        const lightboxImg = document.getElementById("lightbox-img");
+
+        const closeBtn = document.querySelector(".close-btn");
+
+        // OPEN LIGHTBOX
+
+        galleryImages.forEach((img) => {
+          img.addEventListener("click", () => {
+            lightboxImg.src = img.src;
+
+            lightboxImg.alt = img.alt;
+
+            lightbox.classList.add("active");
+
+            document.body.style.overflow = "hidden";
+          });
+        });
+
+        // CLOSE LIGHTBOX
+
+        function closeLightbox() {
+          lightbox.classList.remove("active");
+
+          lightboxImg.src = "";
+
+          document.body.style.overflow = "";
+        }
+
+        // CLOSE BUTTON
+
+        closeBtn.addEventListener("click", closeLightbox);
+
+        // CLICK OUTSIDE IMAGE TO CLOSE
+
+        lightbox.addEventListener("click", (e) => {
+          if (e.target === lightbox) {
+            closeLightbox();
+          }
+        });
+
+        // ESCAPE KEY TO CLOSE
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && lightbox.classList.contains("active")) {
+            closeLightbox();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

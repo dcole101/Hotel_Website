@@ -1,0 +1,203 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELECTRIC SPUDS | PREVIOUS PITCHES</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="sidepagestyle.css" rel="stylesheet" type="text/css" />
+    <link rel="icon" type="image/svg+xml" href="images/6-removebg-preview.png" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar sticky-top navbar-expand-lg" style="background-color: #070909">
+      <div class="container-fluid">
+        <a
+          class="navbar-brand"
+          style="color: #ff850b; font-size: 12px; font-family: &quot;Electric Toaster&quot;"
+          href="index.html">
+          ES HOME</a
+        >
+
+        <a class="mx-2" href="https://www.linkedin.com/in/electricspuds/"><i class="fa-brands fa-linkedin"></i></a>
+        <a class="mx-2" href="https://www.youtube.com/@ElectricSpuds#"><i class="fa-brands fa-youtube"></i></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse text-end" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" style="color: #dcd9d6" href="about.html">ABOUT US</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="color: #dcd9d6" href="team.html">OUR TEAM</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="color: #dcd9d6" href="blog.html">BLOG</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="color: #dcd9d6" href="contact.html">CONTACT</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- /Navbar -->
+
+    <div class="mx-auto mx-2" style="max-width: 1200px">
+      <div style="margin-left: 10px; margin-right: 10px">
+        <!-- Page Banner -->
+        <a style="display: block; padding: 40px 0px">
+          <div class="container flex">
+            <div class="blur"></div>
+            <div class="overlay"></div>
+            <div class="content">
+              <h1>The Team</h1>
+              <br />
+            </div>
+          </div>
+        </a>
+
+        <section class="photo-gallery">
+
+          <!DOCTYPE html>
+<html lang="ko">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RFTLNZRCPE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RFTLNZRCPE');
+  </script>
+
+  <meta charset="UTF-8">
+  <title>photo Archive</title>
+  <style>
+    /* body {
+      background-color: #ffffff; 
+      margin: 0;
+      padding: 50px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px; 
+      justify-content: center;
+      align-items: center;  
+      min-height: 100vh;
+    } */
+
+    .card-container {
+      width: 200px; 
+      perspective: 1000px;
+      display: inline-block;
+       margin: 10px;
+    }
+
+    .card-inner {
+      position: relative;
+      width: 100%;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      transform-style: preserve-3d;
+      cursor: pointer;
+ 
+    }
+
+    .card-container:hover .card-inner {
+      transform: rotateY(180deg) scale(1.05);
+    }
+
+    .card-front, .card-back {
+      width: 100%;
+      backface-visibility: hidden;
+      background: rgba(255, 255, 255, 0);
+      padding: 3px; 
+      box-sizing: border-box;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.07);
+      border: 1px solid #dddddd00;
+    }
+
+    .card-front {
+      position: relative;
+      z-index: 2;
+    }
+
+    .card-front img {
+      width: 100%;
+      height: auto; /* 비율 유지 */
+      display: block;
+    }
+
+    .card-back {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotateY(180deg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      z-index: 1;
+       border: 1px solid rgb(31, 31, 31);
+    }
+
+    .card-back h2 { font-family: 'Courier New', serif; font-size: 18px; margin: 0; color: #afafaf; }
+    .card-back p { font-family: 'Courier New', serif; font-size: 13px; margin: 8px 0 0 0; color: #ff5b1a; }
+
+    #modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(36, 36, 36, 0.9);
+      cursor: zoom-out;
+      justify-content: center;
+      align-items: center;
+    }
+    #modal img { max-width: 95%; max-height: 95%; border: 1px solid rgba(255, 255, 255, 0); }
+  </style>
+</head>
+<body>
+
+    <div class="card-container">
+    <div class="card-inner" onclick="openModal(this)">
+      <div class="card-front"><div><img src="ids/bailey_id.png"></div></div>
+      <div class="card-back"><h2>Bailey Hoffman</h2><p style="color: grey;"><b>Title Tile, Tile Here</b></p><a href="#"><p>email@gmail.com</p></a></div>
+    </div>
+  </div>
+
+  
+    <div class="card-container">
+    <div class="card-inner" onclick="openModal(this)">
+      <div class="card-front"><div><img src="ids/dani_id.png"></div></div>
+      <div class="card-back"><h2>Danielle Cole</h2><p style="color: grey;"><b>Title Tile, Tile Here</b></p><a href="#"><p>email@gmail.com</p></a></div>
+    </div>
+  </div>
+
+  <div id="modal" onclick="closeModal()"><img id="modal-img" src=""></div>
+
+  <script>
+    function openModal(card) {
+      const imgSrc = card.querySelector('img').src;
+      document.getElementById('modal-img').src = imgSrc;
+      document.getElementById('modal').style.display = 'flex';
+    }
+    function closeModal() { document.getElementById('modal').style.display = 'none'; }
+  </script>
+
+</body>
+</html>
+        </section>
+  </body>
+</html>
