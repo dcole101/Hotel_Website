@@ -8,6 +8,26 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Kanopi";
+  src:
+    url("KanopiBrazil-Regular.woff2") format("woff2"),
+    url("KanopiBrazil-Regular.woff2") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Impacted";
+  src:
+    url("IMPACTED.woff2") format("woff2"),
+    url("IMPACTED.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 p {
   font-size: 1.2em;
 }
@@ -16,7 +36,6 @@ body {
   margin: 0;
   position: relative;
   isolation: isolate;
-  /* Your text color stays normal (not greyscaled) */
   color: #ff6600;
   font-family: "MS Gothic", sans-serif;
 }
@@ -25,8 +44,8 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background: url(images/background_orange.png) no-repeat;
-  background-size: cover; /* Optional: stretches image to fill screen */
+  background: url(images/milad-fakurian-b7xmQWfmcDU-unsplash.jpg) no-repeat;
+  background-size: cover;
   z-index: -1;
 }
 
@@ -51,14 +70,42 @@ h1 {
   margin-top: 70px;
 }
 
+.title-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 150px;
+  left: 0;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
 .title {
   color: white;
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 150px;
-  margin-left: auto;
-  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.title h1 {
+  font-family: "Impacted", sans-serif;
+  font-size: clamp(2.5rem, 6vw, 6rem);
+  font-weight: normal;
+  font-style: normal;
+  text-transform: uppercase;
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.title span {
+  font-family: "MS Gothic", sans-serif;
+  font-size: clamp(0.75rem, 1.5vw, 1.25rem);
+  letter-spacing: clamp(1px, 0.2vw, 3px);
+  margin-top: 12px;
   text-align: center;
 }
 
@@ -85,8 +132,6 @@ article {
   text-align: justify;
 }
 
-/* GButton */
-/* From Uiverse.io by BHARGAVPATEL1244 */
 button {
   outline: none;
   cursor: pointer;
@@ -275,8 +320,8 @@ button:hover::before {
   background: rgba(7, 9, 9, 0.85);
   border-top: 3px solid #ff850b;
   color: #ff850b;
-  font-family: "Electric Toaster", "MS Gothic", sans-serif;
-  font-size: 14px;
+  font-family: "Impacted", sans-serif;
+  font-size: 20px;
   letter-spacing: 2px;
   text-transform: uppercase;
   text-align: center;

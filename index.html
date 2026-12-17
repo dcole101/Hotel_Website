@@ -9,16 +9,85 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
       integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
       crossorigin="anonymous" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
+      integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
+      crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/rellax/1.6.2/rellax.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous" />
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
 
     <link href="style.css" rel="stylesheet" type="text/css" media="all" />
     <link rel="icon" type="image/svg+xml" href="images/6-removebg-preview.png" />
+
+    <style>
+      body {
+        background: url(https://powell-general-electric.neocities.org/assets/52c04b149071329.62e0ea064a123.jpg)
+          no-repeat fixed;
+        background-size: cover;
+      }
+
+      .navbar-toggler-icon {
+        filter: invert(1);
+      }
+    </style>
   </head>
+
+  <!-- Navbar -->
+  <nav class="navbar sticky-top navbar-expand-lg" style="background-color: #070909">
+    <div class="container-fluid">
+      <a
+        class="navbar-brand"
+        style="color: #ff850b; font-size: 1.5em; font-family: &quot;Impacted&quot;"
+        href="index.html"
+        >HOME</a
+      >
+      <a class="mx-2" href="https://www.linkedin.com/in/electricspuds/"><i class="fa-brands fa-linkedin"></i></a>
+      <a class="mx-2" href="https://www.youtube.com/@ElectricSpuds#"><i class="fa-brands fa-youtube"></i></a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse text-end" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" style="color: #dcd9d6" href="about.html">ABOUT US</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="color: #dcd9d6" href="team.html">THE TEAM</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="color: #dcd9d6" href="blog.html">BLOG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="color: #dcd9d6" href="contact.html">CONTACT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="color: #dcd9d6" href="pitches.html">PITCHES</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- /Navbar -->
 
   <body>
     <!-- Navbar -->
-    <nav class="navbar sticky-top navbar-expand-lg" style="background-color: #070909">
+    <!-- <nav class="navbar sticky-top navbar-expand-lg" style="background-color: #070909">
       <div class="container-fluid">
         <a
           class="navbar-brand"
@@ -49,31 +118,26 @@
           </ul>
         </div>
       </div>
-    </nav>
+    </nav> -->
     <!-- /Navbar -->
 
     <div class="mx-auto">
-      <div class="title">
+      <!-- <div class="title">
         <h1 style="font-size: 3.5vw; font-weight: bold; font-style: italic; font-family: &quot;Electric Toaster&quot;">
           ELECTRIC SPUDS
         </h1>
-        <span style="font-size: 20px; letter-spacing: 2px; margin-top: -10px; position: absolute"
+        <span style="font-size: 20px; letter-spacing: 2px; margin-top: 50px; margin-left: -130px; position: absolute"
           >A Collaborative 3D Animation Group</span
         >
+      </div> -->
+
+      <div class="title-container">
+        <div class="title">
+          <h1 style="font-size: 6.5vw; font-style: italic; font-family: &quot;Impacted&quot;">ELECTRIC SPUDS</h1>
+          <span style="color: #ff850b">A Collaborative 3D Animation Group</span>
+        </div>
       </div>
     </div>
-
-    <!-- <div class="mx-md-0 mx-1 col-md-auto col">
-        <img src="https://powell-general-electric.neocities.org/assets/magnetismnotes.png" 
-        style="max-width:15%; position:fixed; bottom:5px; right:-50px; z-index:3; opacity:50%;" ></div>
-        
-     <div class="mx-md-0 mx-1 col-md-auto col">
-        <img src="https://powell-general-electric.neocities.org/assets/angeldiagram.png" 
-        style="max-width:15%; position:fixed; bottom:300px; left:-10px; z-index:3; opacity:50%; transform:rotate(2deg);" ></div>
-
-     <div class="mx-md-0 mx-1 col-md-auto col">
-        <img src="https://powell-general-electric.neocities.org/assets/signatures.png" 
-        style="max-width:15%; position:fixed; bottom:0px; left:0px; z-index:3; opacity:50%;" ></div> -->
 
     <div class="content line" style="min-width: 100%; margin-top: 150px">
       <div class="mx-auto p-4" style="max-width: 1500px; margin-top: 150px">
@@ -194,9 +258,11 @@
           <h2></h2>
 
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus
-            posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum. Donec ullamcorper nulla non metus
-            auctor fringilla.
+            Every project starts somewhere! Before settling on our current projects, we've spent time pitching,
+            brainstorming, and developing ideas of our own. From short film concepts to game ideas and experimental
+            creative projects, this is where we get to explore what interests us, throw around some wild ideas, and see
+            what sticks. Not every pitch makes it to production, but every idea helps us figure out what we want to
+            create next.
           </p>
           <a href="pitches.html"
             ><button><span>Explore Pitches</span></button></a
