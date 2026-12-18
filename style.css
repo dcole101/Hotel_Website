@@ -9,10 +9,10 @@
 }
 
 @font-face {
-  font-family: "Kanopi";
+  font-family: "Rowdies";
   src:
-    url("KanopiBrazil-Regular.woff2") format("woff2"),
-    url("KanopiBrazil-Regular.woff2") format("woff");
+    url("Rowdies-Regular.woff2") format("woff2"),
+    url("Rowdies-Regular.woff") format("woff");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -44,7 +44,7 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background: url(images/milad-fakurian-b7xmQWfmcDU-unsplash.jpg) no-repeat;
+  background: url(images/background_orange.png) no-repeat;
   background-size: cover;
   z-index: -1;
 }
@@ -53,7 +53,7 @@ h1 {
   font-weight: bold;
   padding: 10px 0px 10px 0px;
   font-family: "MS Gothic", sans-serif;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
 }
 
 .line {
@@ -91,11 +91,11 @@ h1 {
 }
 
 .title h1 {
-  font-family: "Impacted", sans-serif;
+  font-family: "Rowdies", sans-serif;
   font-size: clamp(2.5rem, 6vw, 6rem);
   font-weight: normal;
   font-style: normal;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
   line-height: 1;
   margin: 0;
   padding: 0;
@@ -320,7 +320,7 @@ button:hover::before {
   background: rgba(7, 9, 9, 0.85);
   border-top: 3px solid #ff850b;
   color: #ff850b;
-  font-family: "Impacted", sans-serif;
+  font-family: "Rowdies", sans-serif;
   font-size: 20px;
   letter-spacing: 2px;
   text-transform: uppercase;
