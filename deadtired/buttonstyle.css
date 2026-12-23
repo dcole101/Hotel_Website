@@ -30,3 +30,11 @@
   background: #4b0606;
   cursor: pointer;
 }
+
+.social a {
+  color: #4b0606;
+}
+
+.social a:hover {
+  color: #f8d253;
+}

@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  /* ---------- 1. Placeholder images (generated SVG, no text) ---------- */
+  /* ---------- 1. Placeholder images ---------- */
   const placeholder = (w, h, seed) => {
     const hue = 28 + ((seed * 7) % 14);
     const svg = `

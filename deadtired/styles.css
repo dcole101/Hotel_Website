@@ -363,7 +363,7 @@ h2 {
 .panel-body > p:first-of-type::first-letter {
   font-family: var(--font-display);
   float: left;
-  font-size: 3.6rem;
+  font-size: 4rem;
   line-height: 0.85;
   padding: 0.1em 0.12em 0 0;
   color: var(--brown);
@@ -675,7 +675,7 @@ h2 {
     width: min(320px, 90%);
   }
   .panel-body > p:first-of-type::first-letter {
-    font-size: 3rem;
+    font-size: 4rem;
   }
 }
 @media (max-width: 440px) {
@@ -915,7 +915,6 @@ html {
   margin-left: +20px; /* Exactly half of width to center on cursor */
   margin-top: +20px; /* Exactly half of height to center on cursor */
 
-  /* Control the lag/smoothness speed here */
   transition: transform 0.15s cubic-bezier(0.25, 1, 0.5, 1);
   will-change: transform;
 }

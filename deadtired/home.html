@@ -11,6 +11,8 @@
       href="https://fonts.googleapis.com/css2?family=Limelight&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
       rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="concepts.css" />
+
     <script src="script.js"></script>
   </head>
   <body>
@@ -39,7 +41,10 @@
       <img src="ghost_cursor2.png" alt="Trailing Asset" class="trailing-image" id="trailImage" />
 
       <div class="site-header__bar">
-        <a class="site-header__brand" href="#">Dead Tired</a>
+        <a class="navbar-brand" href="#">
+          <img src="Images/logo.svg" alt="Home" class="navbar-logo" />
+        </a>
+        <a class="site-header__brand" href="home.html">Dead Tired</a>
 
         <button class="site-header__toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
           <span></span><span></span><span></span>
@@ -50,8 +55,9 @@
           <a href="#meet-the-characters">Meet the Characters</a>
           <!-- <a href="#the-deepwoods-hotel">The Deepwoods Hotel</a> -->
           <a href="conceptgallery.html">Concept Art</a>
-          <a href="#our-production-journey">Production</a>
-          <a href="#meet-the-team">The Team</a>
+          <!-- <a href="#meet-the-team">The Team</a> -->
+          <a href="gallery.html">Gallery</a>
+          <a style="color: orange" href="#">ES Home</a>
         </nav>
       </div>
     </header>
@@ -65,14 +71,12 @@
         <div class="ticket paper" data-torn>
           <div class="gold-frame">
             <div class="title-plate">
-              <p class="eyebrow">A Short Film by Electric Spuds</p>
+              <!-- <p class="eyebrow">A Short Film by Electric Spuds</p> -->
 
               <img src="LOGO_DEADTIRED2.png" alt="Dead Tired" class="hero-title-image" />
             </div>
           </div>
-          <p class="tagline">
-            A prankster ghost tries to scare a worn-out businessman but ends up making a friend instead.
-          </p>
+          <p class="tagline">A Short Film by Electric Spuds</p>
         </div>
         <span class="coin coin-a"></span>
         <span class="coin coin-b"></span>
@@ -103,6 +107,10 @@
             unsuspecting guest soon becomes a story about overworking, and finding friendship in the most unexpected
             places.
           </p>
+          <div class="photo-frame" style="width: 40rem">
+            <img src="Images/gregbb.png" />
+          </div>
+
           <div class="btn-row">
             <a class="btn" href="gallery.html">View WIP Images!</a>
           </div>
@@ -153,9 +161,6 @@
               </p>
             </article>
           </div>
-        </div>
-        <div class="btn-row">
-          <a class="btn" href="conceptgallery.html">See Character Concept Art!</a>
         </div>
       </section>
 
@@ -240,25 +245,25 @@
             </li>
             <li class="step">
               <div class="gold-frame small"><img src="Images/lighting.jpg" /></div>
-              <span>11. Rendering</span>
+              <span>10. Rendering</span>
             </li>
             <li class="step">
               <div class="gold-frame small"><img src="Images/lightning.jpg" /></div>
-              <span>12. Compositing</span>
+              <span>11. Compositing</span>
             </li>
           </ol>
         </div>
       </section>
 
       <!-- TEAM -->
-      <section class="panel paper reveal" data-torn>
+      <!-- <section class="panel paper reveal" data-torn>
         <div class="panel-head">
           <span class="skyline left"></span>
           <h2>Meet the Team</h2>
           <span class="skyline right"></span>
         </div>
         <div class="panel-body">
-          <p class="center">
+          <p class="center" style="padding-left: 20px; text-align: left">
             Dead Tired is made possible by a collaborative team of artists who share a passion for animation,
             storytelling, and bringing original ideas to life.
           </p>
@@ -322,10 +327,10 @@
             </li>
           </ul>
         </div>
-      </section>
+      </section> -->
 
       <!-- ELECTRIC SPUDS -->
-      <section class="panel paper reveal" data-torn>
+      <!-- <section class="panel paper reveal" data-torn>
         <div class="panel-head">
           <span class="skyline left"></span>
           <h2>About Electric Spuds</h2>
@@ -357,6 +362,29 @@
         <div class="btn-row">
           <a class="btn" href="electric_spuds/index.html">Go to Electric Spuds Homepage</a>
         </div>
+      </section> -->
+
+      <section class="panel paper reveal" data-torn>
+        <div class="panel-head">
+          <span class="skyline left"></span>
+          <h2>Concept Art</h2>
+          <span class="skyline right"></span>
+        </div>
+        <div class="panel-body">
+          <div class="gallery">
+            <!-- IMAGE 1 -->
+            <div class="gallery-item">
+              <img src="Images/concepts/gregposes.jpg" alt="Dead Tired Concept Art" />
+            </div>
+            <div class="gallery-item">
+              <img src="Images/concepts/BBposes.jpg" alt="Dead Tired Concept Art" />
+            </div>
+            <!-- ADD MORE IMAGES HERE -->
+          </div>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="conceptgallery.html">See Concept Art Gallery</a>
+        </div>
       </section>
     </main>
 
@@ -364,7 +392,6 @@
     <footer class="footer paper reveal" data-torn>
       <div class="gold-frame">
         <h2>Follow Our Journey</h2>
-        <!-- <p>From the first story ideas to the final frames, Dead Tired represents a shared commitment to creativity, collaboration, and the craft of animation.</p> -->
         <p class="credit">A film by Electric Spuds.</p>
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
 
@@ -374,14 +401,12 @@
             <li><i class="fa fa-envelope"></i></li>
             <li><i class="fa fa-instagram"></i></li>
             <li>
-              <a style="color: rgb(77, 0, 0)" href="https://www.linkedin.com/in/electricspuds/">
+              <a href="https://www.linkedin.com/in/electricspuds/">
                 <i class="fa fa-linkedin"></i>
               </a>
             </li>
             <li>
-              <a style="color: rgb(77, 0, 0)" href="https://www.youtube.com/@ElectricSpuds">
-                <i class="fa fa-youtube"></i
-              ></a>
+              <a href="https://www.youtube.com/@ElectricSpuds"> <i class="fa fa-youtube"></i></a>
             </li>
           </ul>
         </div>
